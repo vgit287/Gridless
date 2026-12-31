@@ -22,6 +22,20 @@ for cmd in curl tar unzip awk; do
 done
 [ "$missing" -eq 0 ] || exit 1
 
+if command -v aria2c >/dev/null 2>&1 || [ -x /opt/homebrew/bin/aria2c ] || [ -x /usr/local/bin/aria2c ]; then
+  echo "aria2c found: downloads can use multiple connections and mirrors."
+else
+  echo "Optional but recommended: aria2c downloads faster using multiple connections and mirrors."
+  if [ "$(uname -s)" = "Darwin" ]; then
+    echo "  Install it with: brew install aria2"
+  elif command -v apt-get >/dev/null 2>&1 || command -v apt >/dev/null 2>&1; then
+    echo "  Install it with: sudo apt install aria2"
+  else
+    echo "  Install aria2 with your package manager (macOS: brew install aria2; Debian/Ubuntu: sudo apt install aria2)."
+  fi
+  echo "Continuing without aria2c; downloads will use curl."
+fi
+
 if [ "${#}" -gt 1 ]; then
   echo "Usage: $0 [directory]" >&2
   exit 1

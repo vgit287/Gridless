@@ -6,6 +6,7 @@
 *.pbf
 *.pbf.*
 *.part
+*.aria2
 *.bad
 
 # Logs and generated runtime files

@@ -105,11 +105,42 @@ for b in json.load(sys.stdin):
   esac
 }
 
+ARIA2C=""
+for c in "$(command -v aria2c 2>/dev/null)" /opt/homebrew/bin/aria2c /usr/local/bin/aria2c; do
+  if [ -n "$c" ] && [ -x "$c" ]; then ARIA2C="$c"; break; fi
+done
+
+mirror_uris() {
+  # Kiwix publishes a metalink (.meta4) per file listing every mirror; print them best first.
+  curl -sfL -m 60 "$1.meta4" 2>/dev/null | python3 -c '
+import re,sys
+d=sys.stdin.read()
+u=re.findall(r"<url[^>]*priority=\"(\d+)\"[^>]*>([^<]+)</url>",d)
+for p,x in sorted(u,key=lambda t:int(t[0])): print(x.strip())
+' 2>/dev/null
+}
+
 fetch() {
   # $1 url $2 part path $3 resume (yes/no). Without a known size, restart from scratch.
+  if [ "${3:-yes}" != "yes" ]; then rm -f "$2"; fi
+  if [ -n "$ARIA2C" ] && [ "${3:-yes}" = "yes" ]; then
+    # Several connections spread over every mirror; -c continues a partial file from any downloader.
+    local uris; uris=$(mirror_uris "$1")
+    [ -z "$uris" ] && uris="$1"
+    log "aria2c over $(echo "$uris" | wc -l | tr -d ' ') mirror(s)"
+    # shellcheck disable=SC2086
+    "$ARIA2C" -c -x 8 -s 8 -j 1 -k 4M --file-allocation=none --auto-file-renaming=false \
+      --allow-overwrite=true --max-tries=12 --retry-wait=15 --lowest-speed-limit=10K \
+      --summary-interval=300 --console-log-level=warn \
+      -d "$(dirname "$2")" -o "$(basename "$2")" $uris >> "$LOG" 2>&1
+    local rc=$?
+    rm -f "$2.aria2"
+    [ $rc -eq 0 ] && return 0
+    log "aria2c exited $rc; falling back to curl"
+  fi
   # (no bash arrays: macOS bash 3.2 with set -u fails on empty ones)
   local cflag="-C"
-  if [ "${3:-yes}" != "yes" ]; then cflag="--no-progress-meter"; rm -f "$2"; fi
+  if [ "${3:-yes}" != "yes" ]; then cflag="--no-progress-meter"; fi
   curl -L --fail --retry 12 --retry-delay 15 --retry-all-errors $cflag $( [ "$cflag" = "-C" ] && echo - ) \
     --connect-timeout 30 --speed-limit 1024 --speed-time 120 \
     -o "$2" "$1" >> "$LOG" 2>&1

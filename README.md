@@ -31,6 +31,7 @@ To download a smaller collection, edit `$OFFLINE_BASE/tools/sources.tsv` after i
 - macOS on Apple silicon (arm64): tested with kiwix-tools 4.0.0. The scripts support the macOS built-in Bash 3.2.
 - Bash, Python 3.6 or later (standard library only), curl, tar, unzip and awk. On macOS, Python 3 is provided by the Xcode Command Line Tools (`xcode-select --install`) or Homebrew.
 - Enough disk space for the selected content. Use a filesystem that supports files larger than 4 GB, such as APFS, exFAT or ext4.
+- Optional but recommended: [aria2](https://aria2.github.io/) for faster downloads. Install it with `brew install aria2` on macOS or `sudo apt install aria2` on Debian/Ubuntu.
 - An internet connection for the initial download. After that, the library and maps work offline.
 - Optional: a local OpenAI-compatible LLM server for question answering.
 
@@ -163,6 +164,8 @@ Use `--limit` and `--chars` to change how many articles and how much text are su
 Offline medical content and generated answers can be out of date or incorrect. Check important information against the original article and seek professional help when available.
 
 ## Resume and checksums
+
+If `aria2c` is installed, the downloader reads Kiwix's `.meta4` mirror list and uses up to eight connections across those mirrors (or the original URL if no mirror list is available). If aria2 fails or is not installed, it uses curl. Files whose size is unknown are restarted from the beginning, while partial files that already match the expected size go straight to verification.
 
 Downloads are detached with `nohup` and continue after you close the terminal. A lock prevents two downloaders from running against the same library.
 
