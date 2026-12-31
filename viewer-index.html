@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Offline map</title>
+  <link rel="stylesheet" href="vendor/maplibre-gl.css" />
+  <style>
+    html, body, #map { margin: 0; height: 100%; }
+    #note { position: absolute; z-index: 2; left: 8px; bottom: 8px; background: rgba(255,255,255,.85); padding: 4px 8px; font: 12px sans-serif; }
+  </style>
+</head>
+<body>
+  <div id="map"></div>
+  <div id="note">Offline Protomaps basemap. © OpenStreetMap contributors (ODbL).</div>
+  <script src="vendor/maplibre-gl.js"></script>
+  <script src="vendor/pmtiles.js"></script>
+  <script src="vendor/basemaps.js"></script>
+  <script>
+    const protocol = new pmtiles.Protocol();
+    maplibregl.addProtocol("pmtiles", protocol.tile);
+    const origin = location.origin;
+    const style = basemaps.layers ? null : null;
+    // basemaps.layers(name, flavor) returns the layer list for a Protomaps source named "protomaps".
+    const flavor = "light";
+    const layers = basemaps.layers("protomaps", basemaps.namedFlavor(flavor), { lang: "en" });
+    const map = new maplibregl.Map({
+      container: "map",
+      center: [-2.5, 54.0],
+      zoom: 5.2,
+      style: {
+        version: 8,
+        glyphs: origin + "/viewer/assets/fonts/{fontstack}/{range}.pbf",
+        sprite: origin + "/viewer/assets/sprites/v4/light",
+        sources: {
+          protomaps: {
+            type: "vector",
+            url: "pmtiles://" + origin + "/PLANET_FILE",
+            attribution: '<a href="https://protomaps.com">Protomaps</a> © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+          }
+        },
+        layers: layers
+      }
+    });
+    map.addControl(new maplibregl.NavigationControl());
+  </script>
+</body>
+</html>

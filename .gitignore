@@ -1,0 +1,32 @@
+# Downloaded library content and partial downloads
+*.zim
+*.zim.*
+*.zimaa
+*.pmtiles
+*.pbf
+*.pbf.*
+*.part
+*.bad
+
+# Logs and generated runtime files
+*.log
+logs/
+/zim/
+/maps/
+/tools/
+manifest.json
+MANIFEST.md
+library.xml
+*.pid
+*.port
+
+# Python and local system files
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+offline-scripts.tgz
+listings.json

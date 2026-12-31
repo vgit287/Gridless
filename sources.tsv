@@ -1,0 +1,56 @@
+# dest	file	url	bytes	check	group	note	fallback_url	fallback_file	fallback_bytes
+zim	wikipedia_en_medicine_maxi_2026-10.zim	https://download.kiwix.org/zim/wikipedia/wikipedia_en_medicine_maxi_2026-10.zim	1864000000	sha256	medical	WikiMed, English medical Wikipedia, maxi			
+tools	kiwix-tools_macos-arm64-4.0.0.tar.gz	https://download.kiwix.org/release/kiwix-tools/kiwix-tools_macos-arm64-4.0.0.tar.gz	9962585	md5	tools	Official kiwix-tools static build for macOS arm64			
+maps/viewer/vendor	maplibre-gl-5.24.2.tgz	https://registry.npmjs.org/maplibre-gl/-/maplibre-gl-5.24.2.tgz	0	none	viewer	MapLibre GL JS 5.24.2			
+maps/viewer/vendor	pmtiles-4.5.0.tgz	https://registry.npmjs.org/pmtiles/-/pmtiles-4.5.0.tgz	0	none	viewer	PMTiles JS 4.5.0			
+maps/viewer/vendor	basemaps-5.7.2.tgz	https://registry.npmjs.org/@protomaps/basemaps/-/basemaps-5.7.2.tgz	0	none	viewer	Protomaps basemap styles 5.7.2			
+maps/viewer/vendor	basemaps-assets-main.zip	https://github.com/protomaps/basemaps-assets/archive/refs/heads/main.zip	0	none	viewer	Protomaps fonts and sprites			
+zim	mdwiki_en_all_maxi_2026-12.zim	https://download.kiwix.org/zim/other/mdwiki_en_all_maxi_2026-12.zim	2347321345	sha256	medical	MDWiki medical encyclopedia, maxi. The 2026-12 build was listed but not yet on any mirror on 31 Dec 2026; falls back to 2025-11.	https://download.kiwix.org/zim/other/mdwiki_en_all_maxi_2025-11.zim	mdwiki_en_all_maxi_2025-11.zim	2302838768
+zim	libretexts.org_en_med_2025-01.zim	https://download.kiwix.org/zim/libretexts/libretexts.org_en_med_2025-01.zim	1193000000	sha256	medical	LibreTexts Medicine			
+zim	zimgit-medicine_en_2024-08.zim	https://download.kiwix.org/zim/other/zimgit-medicine_en_2024-08.zim	70000000	sha256	medical	Zim-git medicine / first aid			
+zim	medicalsciences.stackexchange.com_en_all_2026-10.zim	https://download.kiwix.org/zim/stack_exchange/medicalsciences.stackexchange.com_en_all_2026-10.zim	61000000	sha256	medical	Medical Sciences Stack Exchange			
+zim	librepathology_en_all_maxi_2026-11.zim	https://download.kiwix.org/zim/other/librepathology_en_all_maxi_2026-11.zim	79000000	sha256	medical	Libre Pathology			
+zim	zimgit-post-disaster_en_2024-05.zim	https://download.kiwix.org/zim/other/zimgit-post-disaster_en_2024-05.zim	645000000	sha256	medical	Post-disaster guide			
+zim	zimgit-water_en_2024-08.zim	https://download.kiwix.org/zim/other/zimgit-water_en_2024-08.zim	21000000	sha256	medical	Water treatment guide			
+zim	zimgit-food-preparation_en_2025-04.zim	https://download.kiwix.org/zim/other/zimgit-food-preparation_en_2025-04.zim	98000000	sha256	medical	Food preparation guide			
+zim	zimgit-knots_en_2024-08.zim	https://download.kiwix.org/zim/other/zimgit-knots_en_2024-08.zim	28000000	sha256	medical	Knots guide			
+zim	wikipedia_en_all_maxi_2026-12.zim	https://download.kiwix.org/zim/wikipedia/wikipedia_en_all_maxi_2026-12.zim	129998000000	sha256	wikipedia	Wikipedia English, all articles, maxi (with images)			
+zim	wikivoyage_en_all_maxi_2026-12.zim	https://download.kiwix.org/zim/wikivoyage/wikivoyage_en_all_maxi_2026-12.zim	1081000000	sha256	wikivoyage	Wikivoyage English, maxi			
+maps	great-britain-latest.osm.pbf	https://download.geofabrik.de/europe/great-britain-latest.osm.pbf	2224000000	md5	osm-uk	Geofabrik Great Britain extract, for offline routing			
+maps	20261230.pmtiles	https://build.protomaps.com/20261230.pmtiles	140666840119	protomaps-md5	osm-planet	Protomaps planet basemap, vector PMTiles, build 2026-12-30, basemap schema 4.15.2			
+zim	wiktionary_en_all_nopic_2026-11.zim	https://download.kiwix.org/zim/wiktionary/wiktionary_en_all_nopic_2026-11.zim	14848000000	sha256	reference	Wiktionary English (only nopic is published)			
+zim	wikibooks_en_all_maxi_2026-10.zim	https://download.kiwix.org/zim/wikibooks/wikibooks_en_all_maxi_2026-10.zim	4740000000	sha256	reference	Wikibooks English, maxi			
+zim	wikisource_en_all_maxi_2026-09.zim	https://download.kiwix.org/zim/wikisource/wikisource_en_all_maxi_2026-09.zim	8616000000	sha256	reference	Wikisource English, maxi			
+zim	ifixit_en_all_2026-12.zim	https://download.kiwix.org/zim/ifixit/ifixit_en_all_2026-12.zim	4261000000	sha256	practical	iFixit repair guides			
+zim	wikiversity_en_all_maxi_2026-11.zim	https://download.kiwix.org/zim/wikiversity/wikiversity_en_all_maxi_2026-11.zim	2110000000	sha256	reference	Wikiversity English, maxi			
+zim	survivors_en_all_maxi_2026-12.zim	https://download.kiwix.org/zim/other/survivors_en_all_maxi_2026-12.zim	95000000	sha256	practical	Survivors wiki			
+zim	trueprepper.com_en_all_2026-05.zim	https://download.kiwix.org/zim/other/trueprepper.com_en_all_2026-05.zim	1424000000	sha256	practical	TruePrepper			
+zim	appropedia_en_all_maxi_2026-02.zim	https://download.kiwix.org/zim/other/appropedia_en_all_maxi_2026-02.zim	582000000	sha256	practical	Appropedia sustainability			
+zim	scoutwiki.org_en_all_maxi_2026-12.zim	https://download.kiwix.org/zim/other/scoutwiki.org_en_all_maxi_2026-12.zim	25000000	sha256	practical	ScoutWiki outdoor skills			
+zim	wikiciv_en_all_maxi_2025-11.zim	https://download.kiwix.org/zim/other/wikiciv_en_all_maxi_2025-11.zim	5000000	sha256	practical	WikiCiv			
+zim	gardenology.org_en_all_full_2026-12.zim	https://download.kiwix.org/zim/other/gardenology.org_en_all_full_2026-12.zim	114000000	sha256	practical	Gardenology			
+zim	energypedia_en_all_maxi_2026-06.zim	https://download.kiwix.org/zim/other/energypedia_en_all_maxi_2026-06.zim	800000000	sha256	practical	Energypedia			
+zim	restarters_en_all_maxi_2026-10.zim	https://download.kiwix.org/zim/other/restarters_en_all_maxi_2026-10.zim	17000000	sha256	practical	Restarters repair guides			
+zim	theworldfactbook_en_all_2026-02.zim	https://download.kiwix.org/zim/other/theworldfactbook_en_all_2026-02.zim	407000000	sha256	reference	CIA World Factbook			
+zim	unix.stackexchange.com_en_all_2026-10.zim	https://download.kiwix.org/zim/stack_exchange/unix.stackexchange.com_en_all_2026-10.zim	0	sha256	stackexchange	unix.stackexchange.com			
+zim	electronics.stackexchange.com_en_all_2026-10.zim	https://download.kiwix.org/zim/stack_exchange/electronics.stackexchange.com_en_all_2026-10.zim	0	sha256	stackexchange	electronics.stackexchange.com			
+zim	diy.stackexchange.com_en_all_2026-10.zim	https://download.kiwix.org/zim/stack_exchange/diy.stackexchange.com_en_all_2026-10.zim	0	sha256	stackexchange	diy.stackexchange.com			
+zim	cooking.stackexchange.com_en_all_2026-10.zim	https://download.kiwix.org/zim/stack_exchange/cooking.stackexchange.com_en_all_2026-10.zim	0	sha256	stackexchange	cooking.stackexchange.com			
+zim	gardening.stackexchange.com_en_all_2026-10.zim	https://download.kiwix.org/zim/stack_exchange/gardening.stackexchange.com_en_all_2026-10.zim	0	sha256	stackexchange	gardening.stackexchange.com			
+zim	askubuntu.com_en_all_2026-10.zim	https://download.kiwix.org/zim/stack_exchange/askubuntu.com_en_all_2026-10.zim	0	sha256	stackexchange	askubuntu.com			
+zim	superuser.com_en_all_2026-10.zim	https://download.kiwix.org/zim/stack_exchange/superuser.com_en_all_2026-10.zim	0	sha256	stackexchange	superuser.com			
+zim	outdoors.stackexchange.com_en_all_2026-10.zim	https://download.kiwix.org/zim/stack_exchange/outdoors.stackexchange.com_en_all_2026-10.zim	0	sha256	stackexchange	outdoors.stackexchange.com			
+zim	mechanics.stackexchange.com_en_all_2026-10.zim	https://download.kiwix.org/zim/stack_exchange/mechanics.stackexchange.com_en_all_2026-10.zim	0	sha256	stackexchange	mechanics.stackexchange.com			
+zim	sustainability.stackexchange.com_en_all_2026-10.zim	https://download.kiwix.org/zim/stack_exchange/sustainability.stackexchange.com_en_all_2026-10.zim	0	sha256	stackexchange	sustainability.stackexchange.com			
+zim	ham.stackexchange.com_en_all_2026-10.zim	https://download.kiwix.org/zim/stack_exchange/ham.stackexchange.com_en_all_2026-10.zim	0	sha256	stackexchange	ham.stackexchange.com			
+zim	homebrew.stackexchange.com_en_all_2026-10.zim	https://download.kiwix.org/zim/stack_exchange/homebrew.stackexchange.com_en_all_2026-10.zim	0	sha256	stackexchange	homebrew.stackexchange.com			
+zim	woodworking.stackexchange.com_en_all_2026-10.zim	https://download.kiwix.org/zim/stack_exchange/woodworking.stackexchange.com_en_all_2026-10.zim	0	sha256	stackexchange	woodworking.stackexchange.com			
+zim	bicycles.stackexchange.com_en_all_2026-10.zim	https://download.kiwix.org/zim/stack_exchange/bicycles.stackexchange.com_en_all_2026-10.zim	0	sha256	stackexchange	bicycles.stackexchange.com			
+zim	biology.stackexchange.com_en_all_2026-10.zim	https://download.kiwix.org/zim/stack_exchange/biology.stackexchange.com_en_all_2026-10.zim	0	sha256	stackexchange	biology.stackexchange.com			
+zim	chemistry.stackexchange.com_en_all_2026-10.zim	https://download.kiwix.org/zim/stack_exchange/chemistry.stackexchange.com_en_all_2026-10.zim	0	sha256	stackexchange	chemistry.stackexchange.com			
+zim	physics.stackexchange.com_en_all_2026-10.zim	https://download.kiwix.org/zim/stack_exchange/physics.stackexchange.com_en_all_2026-10.zim	0	sha256	stackexchange	physics.stackexchange.com			
+zim	fitness.stackexchange.com_en_all_2026-10.zim	https://download.kiwix.org/zim/stack_exchange/fitness.stackexchange.com_en_all_2026-10.zim	0	sha256	stackexchange	fitness.stackexchange.com			
+zim	raspberrypi.stackexchange.com_en_all_2026-10.zim	https://download.kiwix.org/zim/stack_exchange/raspberrypi.stackexchange.com_en_all_2026-10.zim	0	sha256	stackexchange	raspberrypi.stackexchange.com			
+zim	serverfault.com_en_all_2026-10.zim	https://download.kiwix.org/zim/stack_exchange/serverfault.com_en_all_2026-10.zim	0	sha256	stackexchange	serverfault.com			
+zim	apple.stackexchange.com_en_all_2026-10.zim	https://download.kiwix.org/zim/stack_exchange/apple.stackexchange.com_en_all_2026-10.zim	0	sha256	stackexchange	apple.stackexchange.com			
+zim	travel.stackexchange.com_en_all_2026-10.zim	https://download.kiwix.org/zim/stack_exchange/travel.stackexchange.com_en_all_2026-10.zim	0	sha256	stackexchange	travel.stackexchange.com			
